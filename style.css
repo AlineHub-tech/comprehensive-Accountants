@@ -1,0 +1,243 @@
+:root {
+  --primary: #2563eb;
+  --primary-dark: #1e40af;
+  --bg: #f3f4f6;
+  --white: #ffffff;
+  --text-dark: #111827;
+  --text-light: #6b7280;
+  --radius: 10px;
+  --shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+/* ===== Body ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--text-dark);
+}
+
+/* ===== Header / Navbar ===== */
+header {
+  width: 100%;
+  background: var(--white);
+  padding: 18px 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: var(--shadow);
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 10;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--primary);
+}
+
+.top-nav a {
+  margin-left:10px;
+  color: var(--text-dark);
+  font-weight: 500;
+  text-decoration: none;
+  transition: 0.2s;
+}
+
+.top-nav a:hover {
+  color: var(--primary);
+}
+
+.login-btn {
+  padding: 8px 16px;
+  background: var(--primary);
+  color: #fff;
+  border-radius: 8px;
+}
+
+/* ===== Main / Hero Section ===== */
+.main {
+  margin-top: 90px;
+  padding: 20px;
+}
+
+.hero-section {
+  width: 100%;
+  height: 300px;
+  background: linear-gradient(to right, #1e3a8a, #2563eb);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  border-radius: var(--radius);
+  margin-bottom: 30px;
+}
+
+.hero-text h4 {
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 16px;
+}
+
+/* ===== Cards Section ===== */
+.cards-section .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: var(--white);
+  padding: 20px;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: var(--primary);
+}
+
+.card p {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+/* ===== Forms ===== */
+.form-group {
+  margin-bottom: 18px;
+  margin-left: 30%;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-dark);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: var(--radius);
+  background: #989da1;
+  margin-top: 5px;
+  width:40%;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(37,99,235,0.2);
+}
+
+.btn-submit {
+  padding: 10px 18px;
+  background: var(--primary);
+  color: #100881;
+  border: none;
+  width:10%;
+  border-radius: var(--radius);
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.2s ease;
+}
+
+.btn-submit:hover {
+  background: var(--primary-dark);
+}
+
+/* ===== Tables ===== */
+table {
+  width: 70%;
+  border-collapse: collapse;
+  margin-top: 20px;
+  margin-left: 20%;
+  font-size: 14px;
+}
+h2{
+    margin-left: 50%;
+}
+table th {
+  background: var(--primary);
+  color: #fff;
+  padding: 14px;
+  text-align: left;
+}
+
+table td {
+  padding: 12px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  color: var(--text-dark);
+}
+
+table tr:hover td {
+  background: #f3f4f6;
+}
+
+/* Table action buttons */
+.table .btn-action {
+  padding: 6px 12px;
+  font-size: 12px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.table .btn-edit {
+  background: #10b981; /* green */
+  color: #fff;
+}
+
+.table .btn-edit:hover {
+  background: #059669;
+}
+
+.table .btn-delete {
+  background: #ef4444; /* red */
+  color: #fff;
+}
+
+.table .btn-delete:hover {
+  background: #b91c1c;
+}
+
+/* ===== Footer ===== */
+footer {
+  margin-top: 40px;
+  background: #1e3a8a;
+  color: #fff;
+  text-align: center;
+  padding: 18px;
+  font-size: 14px;
+  border-radius: var(--radius);
+}
+.containe{
+    margin-left: 30%;
+    margin-top: 30%;
+}
